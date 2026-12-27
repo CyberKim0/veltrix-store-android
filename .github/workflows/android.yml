@@ -19,7 +19,7 @@ jobs:
           java-version: '17'
 
       - name: Extract project
-        run: unzip -o VELTRIX_STORE_PHONE_BUILD.zip -d .
+        run: unzip -o VELTRIX_STORE_PHONE_BUILD_WITH_ICON.zip -d .
 
       - uses: gradle/actions/setup-gradle@v4
         with:
